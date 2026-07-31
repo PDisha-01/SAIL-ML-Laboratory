@@ -1,6 +1,6 @@
 PROJECTS OVERVIEW:-
 
-Module 1: Image Processing Using Python and Pillow
+**Module 1: Image Processing Using Python and Pillow**
 
 1.1 Introduction to Image Processing
 
@@ -22,7 +22,7 @@ Format Conversion
 1.4 Results and Observations
 
 
-Module 2: Directory Organizer Based on File Extensions
+**Module 2: Directory Organizer Based on File Extensions**
 <img width="1920" height="1200" alt="Project 2" src="https://github.com/user-attachments/assets/980dfabb-7d53-4dc9-9c1a-ecf0895010a4" />
 
 2.1 Introduction to File Handling in Python
@@ -37,7 +37,7 @@ Module 2: Directory Organizer Based on File Extensions
 
 
 
-Module 3: Machine Learning with Iris Dataset
+**Module 3: Machine Learning with Iris Dataset**
 
 
 3.1 Introduction to Supervised Learning
@@ -56,7 +56,7 @@ Module 3: Machine Learning with Iris Dataset
 
 
 
-Module 4: Machine Learning with Titanic Dataset
+**Module 4: Machine Learning with Titanic Dataset**
 
 4.1 Problem Definition - Survival Prediction
 
