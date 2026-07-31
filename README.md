@@ -3,7 +3,6 @@ PROJECTS OVERVIEW:-
 Module 1: Image Processing Using Python and Pillow
 
 1.1 Introduction to Image Processing
-<img width="1920" height="1200" alt="Project 1" src="https://github.com/user-attachments/assets/708c6af8-3b0b-40b6-84e0-2b03f30bf6cd" />
 
 1.2 Overview of Pillow Library
 
@@ -14,12 +13,17 @@ Module 1: Image Processing Using Python and Pillow
   Image Cropping
   
   Color Adjustments (Brightness, Contrast, etc.)
-  
-  Format Conversion
+  <img width="1920" height="1200" alt="p3_rotate" src="https://github.com/user-attachments/assets/8d453bba-aeb1-49a2-a7cb-adfe29afe670" />
+<img width="1920" height="1200" alt="p3_grayscale" src="https://github.com/user-attachments/assets/d6b309f2-88f1-446d-8daa-0d6a385f96b9" />
+<img width="1920" height="1200" alt="p3_blur" src="https://github.com/user-attachments/assets/be8b1a27-0903-4382-af9a-c958a862353b" />
+
+Format Conversion
   
 1.4 Results and Observations
 
+
 Module 2: Directory Organizer Based on File Extensions
+<img width="1920" height="1200" alt="Project 2" src="https://github.com/user-attachments/assets/980dfabb-7d53-4dc9-9c1a-ecf0895010a4" />
 
 2.1 Introduction to File Handling in Python
 
@@ -31,10 +35,12 @@ Module 2: Directory Organizer Based on File Extensions
 
 2.5 Benefits and Use Cases
 
+
+
 Module 3: Machine Learning with Iris Dataset
 
+
 3.1 Introduction to Supervised Learning
-<img width="1920" height="1200" alt="Project 3" src="https://github.com/user-attachments/assets/1c7652e7-6575-4eb9-9ecb-bc7401d533cc" />
 
 3.2 Dataset Description
 
@@ -47,6 +53,8 @@ Module 3: Machine Learning with Iris Dataset
 3.6 Model Training and Evaluation
 
 3.7 Conclusion and Accuracy Comparison
+
+
 
 Module 4: Machine Learning with Titanic Dataset
 
