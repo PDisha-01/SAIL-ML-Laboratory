@@ -1,71 +1,84 @@
-PROJECTS OVERVIEW:-
+# 🧠 SAIL ML Laboratory – Python & Machine Learning Experiments
 
-**Module 1: Image Processing Using Python and Pillow**
+A collection of Python programming and Machine Learning laboratory experiments completed during my vocational training at **Steel Authority of India Limited (SAIL)**.
 
-1.1 Introduction to Image Processing
+The repository demonstrates foundational Python concepts, file handling, data preprocessing, visualization, and supervised machine learning using real-world datasets.
 
-1.2 Overview of Pillow Library
+---
 
-1.3 Operations Implemented
+## 📌 Objectives
 
-  Image Resizing
-  
-  Image Cropping
-  
-  Color Adjustments (Brightness, Contrast, etc.)
-  <img width="1920" height="1200" alt="p3_rotate" src="https://github.com/user-attachments/assets/8d453bba-aeb1-49a2-a7cb-adfe29afe670" />
-<img width="1920" height="1200" alt="p3_grayscale" src="https://github.com/user-attachments/assets/d6b309f2-88f1-446d-8daa-0d6a385f96b9" />
-<img width="1920" height="1200" alt="p3_blur" src="https://github.com/user-attachments/assets/be8b1a27-0903-4382-af9a-c958a862353b" />
+- Learn Python programming fundamentals.
+- Understand file and directory management.
+- Explore data preprocessing techniques.
+- Build basic machine learning models.
+- Analyze datasets using Python libraries.
 
-Format Conversion
-  
-1.4 Results and Observations
+---
 
+## 🛠 Technologies Used
 
-**Module 2: Directory Organizer Based on File Extensions**
-<img width="1920" height="1200" alt="Project 2" src="https://github.com/user-attachments/assets/980dfabb-7d53-4dc9-9c1a-ecf0895010a4" />
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- Jupyter Notebook
 
-2.1 Introduction to File Handling in Python
+---
 
-2.2 Understanding OS and Shutil Libraries
+## 📂 Experiments
 
-2.3 Design and Implementation Logic
+### Python
 
-2.4 Before and After Directory Structure
+- Python Fundamentals
+- Functions
+- Loops
+- Object-Oriented Programming
 
-2.5 Benefits and Use Cases
+### File Handling
 
+- Reading Files
+- Writing Files
+- Exception Handling
 
+### Python Modules
 
-**Module 3: Machine Learning with Iris Dataset**
+- OS Module
+- shutil Module
 
+### Machine Learning
 
-3.1 Introduction to Supervised Learning
+- Iris Dataset Classification
+- Titanic Dataset Prediction
+- Data Preprocessing
+- Model Training
+- Model Evaluation
 
-3.2 Dataset Description
+---
 
-3.3 Exploratory Data Analysis (EDA)
+## 📁 Repository Structure
 
-3.4 Data Preprocessing
+```text
+notebooks/
+datasets/
+images/
+docs/
+```
 
-3.5 Model Selection (e.g., KNN, SVM, Decision Tree)
+## 📈 Learning Outcomes
 
-3.6 Model Training and Evaluation
+- Python Programming
+- Data Analysis
+- Machine Learning Fundamentals
+- Dataset Handling
+- Feature Engineering
+- Model Evaluation
 
-3.7 Conclusion and Accuracy Comparison
+---
 
+## 👨‍💻 Author
 
+**Disha Mallick**
 
-**Module 4: Machine Learning with Titanic Dataset**
-
-4.1 Problem Definition - Survival Prediction
-
-4.2 Dataset Overview
-
-4.3 Feature Engineering and Cleaning
-
-4.4 Classification Models Used (Logistic Regression, Random Forest, etc.)
-
-4.5 Model Evaluation - Accuracy, Confusion Matrix
-
-4.6 Final Remarks
+B.Tech CSE
